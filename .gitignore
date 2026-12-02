@@ -1,0 +1,5 @@
+target/
+.vscode/
+.idea/
+*.local.txt
+*.password.txt
